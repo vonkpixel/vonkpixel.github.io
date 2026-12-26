@@ -50,7 +50,14 @@ h1{font-size:42px;line-height:1.05;color:var(--pale);text-shadow:0 3px var(--ink
 .code h2{font-size:36px;line-height:1.1;color:var(--pale);text-shadow:0 3px var(--ink)}
 .code p{margin:10px 0 18px}
 .code .mail{margin:16px 0 0}
-.code b{font-weight:400;color:var(--pale);user-select:all}
+.code .mail b{user-select:all}
+.code b{font-weight:400;color:var(--pale);}
+.use{margin-top:22px;padding-top:18px;border-top:4px solid var(--gold);text-align:left}
+.use h3{margin:0;font-weight:400;font-size:28px;line-height:1.1;color:var(--pale)}
+.use ol{margin-top:12px;padding-left:30px}
+.use li+li{margin-top:8px}
+.use li::marker{color:var(--pale)}
+.use p{margin:14px 0 0}
 .gold{background:#ffd05e;box-shadow:inset 0 -6px #a8701c,inset 0 4px #fff0b8,0 0 0 4px var(--ink)}
 .gold:hover{background:#ffdc85}
 .gold:active{box-shadow:inset 0 4px #a8701c,0 0 0 4px var(--ink)}
@@ -113,6 +120,16 @@ footer p+p{margin-top:6px}
 <p>Does Google Play ask you to pay? Don't buy the game yet. Ask for a promo code first.</p>
 <a class="btn gold" href="mailto:vonkpixel@gmail.com?subject=Promo%20code%20for%20Fold%20%26%20Forge">Ask for a promo code</a>
 <p class="mail">Or send an email to <b>vonkpixel@gmail.com</b></p>
+<div class="use">
+<h3>Got a code? Here's how to use it</h3>
+<ol>
+<li>Finish steps 1 and 2 on this page first.</li>
+<li>Open the Play Store with the same Google account.</li>
+<li>Tap your profile picture, then <b>Payments &amp; subscriptions</b> and <b>Redeem code</b>.</li>
+<li>Enter the code, then install the game.</li>
+</ol>
+<p>Did you get a link in your email? Open it on your phone instead of doing steps 3 and 4. Each code works only once.</p>
+</div>
 </section>
 <div class="stay">
 <h2>Please stay for 14 days</h2>
