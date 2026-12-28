@@ -3,7 +3,7 @@ document.querySelectorAll('.film a').forEach(a => a.addEventListener('click', e 
   if (e.ctrlKey || e.metaKey || e.shiftKey) return;
   e.preventDefault();
   const f = document.createElement('iframe');
-  f.src = 'https://www.youtube-nocookie.com/embed/TmNYYFABD2M?autoplay=1&playsinline=1&rel=0';
+  f.src = 'https://www.youtube-nocookie.com/embed/WqFnFQYXPMA?autoplay=1&playsinline=1&rel=0';
   f.title = 'Fold & Forge trailer';
   f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
   f.referrerPolicy = 'strict-origin-when-cross-origin';
