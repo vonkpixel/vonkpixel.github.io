@@ -86,13 +86,11 @@ footer p+p{margin-top:6px}
 .film a:hover span{background:#f7a673}
 .film+p{margin-top:16px;text-align:center;color:#a9c4b8}
 
-/* hanging wooden signs to the channels */
-.follow{padding:0 18px 22px;text-align:center}
-.follow h2{font-size:32px;color:var(--pale);text-shadow:0 3px var(--ink)}
-.boards{display:flex;flex-wrap:wrap;justify-content:center;gap:0 16px;margin:0 auto;padding-top:22px}
-.board{position:relative;display:inline-flex;align-items:center;gap:10px;min-height:52px;margin:0 4px 26px;padding:6px 14px 6px 12px;color:#2a140a;font-size:24px;line-height:1;text-decoration:none;background:repeating-linear-gradient(#0000 0 12px,#8a532c55 12px 14px),linear-gradient(#d6a066,#b87c46);box-shadow:inset 0 4px #eec48c,inset 0 -4px #8a532c,0 -4px #1c0f08,0 4px #1c0f08,4px 0 #1c0f08,-4px 0 #1c0f08,0 10px #0006}
-.board::before,.board::after{content:"";position:absolute;bottom:calc(100% + 4px);width:4px;height:18px;background:repeating-linear-gradient(#c89a5c 0 4px,#7a5228 4px 8px)}
-.board::before{left:20px}.board::after{right:20px}
+/* small wooden signs to the channels, hanging from the top edge of the page */
+.boards{display:flex;justify-content:center;gap:24px;padding:16px 8px 10px}
+.board{position:relative;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:4px 11px 4px 9px;color:#2a140a;font-size:20px;line-height:1;text-decoration:none;background:repeating-linear-gradient(#0000 0 12px,#8a532c55 12px 14px),linear-gradient(#d6a066,#b87c46);box-shadow:inset 0 4px #eec48c,inset 0 -4px #8a532c,0 -4px #1c0f08,0 4px #1c0f08,4px 0 #1c0f08,-4px 0 #1c0f08,0 8px #0006}
+.board::before,.board::after{content:"";position:absolute;bottom:calc(100% + 4px);width:4px;height:12px;background:repeating-linear-gradient(#c89a5c 0 4px,#7a5228 4px 8px)}
+.board::before{left:16px}.board::after{right:16px}
 .board:hover{filter:brightness(1.12)}.board:focus-visible{outline:4px solid #ffc83a;outline-offset:6px}
 .board svg{flex:none}
 
@@ -111,6 +109,10 @@ footer p+p{margin-top:6px}
 @media (prefers-reduced-motion:reduce){.forge::after,.forge i{animation:none}}
 </style></head><body>
 <main>
+<div class="boards">
+<a class="board" href="https://www.instagram.com/vonkpixel/" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="24" height="24" shape-rendering="crispEdges" aria-hidden="true"><path fill="#1c0f08" d="M4 0h8v1h-8zM2 1h2v1h-2zM12 1h2v1h-2zM1 2h1v1h-1zM14 2h1v1h-1zM1 3h1v1h-1zM14 3h1v1h-1zM0 4h1v1h-1zM15 4h1v1h-1zM0 5h1v1h-1zM15 5h1v1h-1zM0 6h1v1h-1zM15 6h1v1h-1zM0 7h1v1h-1zM15 7h1v1h-1zM0 8h1v1h-1zM15 8h1v1h-1zM0 9h1v1h-1zM15 9h1v1h-1zM0 10h1v1h-1zM15 10h1v1h-1zM0 11h1v1h-1zM15 11h1v1h-1zM1 12h1v1h-1zM14 12h1v1h-1zM1 13h1v1h-1zM14 13h1v1h-1zM2 14h2v1h-2zM12 14h2v1h-2zM4 15h8v1h-8z"/><path fill="#c23a78" d="M4 1h7v1h-7zM2 2h10v1h-10zM2 3h2v1h-2zM1 4h2v1h-2zM4 4h6v1h-6zM1 5h2v1h-2zM4 5h6v1h-6zM1 6h2v1h-2zM4 6h3v1h-3zM9 6h2v1h-2zM1 7h2v1h-2zM4 7h2v1h-2zM7 7h2v1h-2zM10 7h1v1h-1zM4 8h2v1h-2zM7 8h2v1h-2zM10 8h2v1h-2zM4 9h3v1h-3zM9 9h3v1h-3zM6 10h6v1h-6zM7 11h5v1h-5zM12 12h1v1h-1zM9 13h4v1h-4zM10 14h2v1h-2z"/><path fill="#7a3aa0" d="M11 1h1v1h-1zM12 2h2v1h-2zM12 3h2v1h-2zM10 4h2v1h-2zM13 4h2v1h-2zM11 5h1v1h-1zM13 5h2v1h-2zM11 6h1v1h-1zM13 6h2v1h-2zM11 7h1v1h-1zM13 7h2v1h-2zM13 8h2v1h-2zM13 9h2v1h-2zM13 10h2v1h-2zM13 11h2v1h-2zM13 12h1v1h-1zM13 13h1v1h-1z"/><path fill="#fff3c4" d="M4 3h8v1h-8zM3 4h1v1h-1zM12 4h1v1h-1zM3 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM3 6h1v1h-1zM7 6h2v1h-2zM12 6h1v1h-1zM3 7h1v1h-1zM6 7h1v1h-1zM9 7h1v1h-1zM12 7h1v1h-1zM3 8h1v1h-1zM6 8h1v1h-1zM9 8h1v1h-1zM12 8h1v1h-1zM3 9h1v1h-1zM7 9h2v1h-2zM12 9h1v1h-1zM3 10h1v1h-1zM12 10h1v1h-1zM3 11h1v1h-1zM12 11h1v1h-1zM4 12h8v1h-8z"/><path fill="#f0963c" d="M1 8h2v1h-2zM1 9h2v1h-2zM1 10h2v1h-2zM4 10h2v1h-2zM1 11h2v1h-2zM4 11h3v1h-3zM2 12h2v1h-2zM2 13h7v1h-7zM4 14h6v1h-6z"/></svg><span>Instagram</span></a>
+<a class="board" href="https://www.youtube.com/@vonkpixel" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="24" height="24" shape-rendering="crispEdges" aria-hidden="true"><path fill="#1c0f08" d="M2 2h12v1h-12zM1 3h1v1h-1zM14 3h1v1h-1zM0 4h1v1h-1zM15 4h1v1h-1zM0 5h1v1h-1zM15 5h1v1h-1zM0 6h1v1h-1zM15 6h1v1h-1zM0 7h1v1h-1zM15 7h1v1h-1zM0 8h1v1h-1zM15 8h1v1h-1zM0 9h1v1h-1zM15 9h1v1h-1zM0 10h1v1h-1zM15 10h1v1h-1zM0 11h1v1h-1zM15 11h1v1h-1zM1 12h1v1h-1zM14 12h1v1h-1zM2 13h12v1h-12z"/><path fill="#d8402c" d="M2 3h12v1h-12zM1 4h14v1h-14zM1 5h5v1h-5zM8 5h7v1h-7zM1 6h5v1h-5zM10 6h5v1h-5zM1 7h5v1h-5zM12 7h3v1h-3zM1 8h5v1h-5zM12 8h3v1h-3z"/><path fill="#fff3c4" d="M6 5h2v1h-2zM6 6h4v1h-4zM6 7h6v1h-6zM6 8h6v1h-6zM6 9h4v1h-4zM6 10h2v1h-2z"/><path fill="#a82c20" d="M1 9h5v1h-5zM10 9h5v1h-5zM1 10h5v1h-5zM8 10h7v1h-7zM1 11h14v1h-14zM2 12h12v1h-12z"/></svg><span>YouTube</span></a>
+</div>
 <div class="top">
 <div class="forge"><img src="forge-12311.jpg" width="1080" height="1610" alt="The Fold &amp; Forge title screen: a katana above a water wheel and a glowing bar on an anvil, with wooden signs to the river, furnace, workshop, orders, shop and museum"><i></i><i></i><i></i><i></i></div>
 <div class="work">
@@ -180,13 +182,6 @@ footer p+p{margin-top:6px}
 <li><img src="acid-12311.jpg" width="540" height="960" loading="lazy" alt="A blade in an acid bath"><p>Bring out the pattern</p></li>
 <li><img src="museum-12311.jpg" width="540" height="960" loading="lazy" alt="Four finished katanas in museum cases"><p>Fill your museum</p></li>
 </ul>
-</section>
-<section class="follow">
-<h2>Follow the forge</h2>
-<div class="boards">
-<a class="board" href="https://www.instagram.com/vonkpixel/" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="32" height="32" shape-rendering="crispEdges" aria-hidden="true"><path fill="#1c0f08" d="M4 0h8v1h-8zM2 1h2v1h-2zM12 1h2v1h-2zM1 2h1v1h-1zM14 2h1v1h-1zM1 3h1v1h-1zM14 3h1v1h-1zM0 4h1v1h-1zM15 4h1v1h-1zM0 5h1v1h-1zM15 5h1v1h-1zM0 6h1v1h-1zM15 6h1v1h-1zM0 7h1v1h-1zM15 7h1v1h-1zM0 8h1v1h-1zM15 8h1v1h-1zM0 9h1v1h-1zM15 9h1v1h-1zM0 10h1v1h-1zM15 10h1v1h-1zM0 11h1v1h-1zM15 11h1v1h-1zM1 12h1v1h-1zM14 12h1v1h-1zM1 13h1v1h-1zM14 13h1v1h-1zM2 14h2v1h-2zM12 14h2v1h-2zM4 15h8v1h-8z"/><path fill="#c23a78" d="M4 1h7v1h-7zM2 2h10v1h-10zM2 3h2v1h-2zM1 4h2v1h-2zM4 4h6v1h-6zM1 5h2v1h-2zM4 5h6v1h-6zM1 6h2v1h-2zM4 6h3v1h-3zM9 6h2v1h-2zM1 7h2v1h-2zM4 7h2v1h-2zM7 7h2v1h-2zM10 7h1v1h-1zM4 8h2v1h-2zM7 8h2v1h-2zM10 8h2v1h-2zM4 9h3v1h-3zM9 9h3v1h-3zM6 10h6v1h-6zM7 11h5v1h-5zM12 12h1v1h-1zM9 13h4v1h-4zM10 14h2v1h-2z"/><path fill="#7a3aa0" d="M11 1h1v1h-1zM12 2h2v1h-2zM12 3h2v1h-2zM10 4h2v1h-2zM13 4h2v1h-2zM11 5h1v1h-1zM13 5h2v1h-2zM11 6h1v1h-1zM13 6h2v1h-2zM11 7h1v1h-1zM13 7h2v1h-2zM13 8h2v1h-2zM13 9h2v1h-2zM13 10h2v1h-2zM13 11h2v1h-2zM13 12h1v1h-1zM13 13h1v1h-1z"/><path fill="#fff3c4" d="M4 3h8v1h-8zM3 4h1v1h-1zM12 4h1v1h-1zM3 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM3 6h1v1h-1zM7 6h2v1h-2zM12 6h1v1h-1zM3 7h1v1h-1zM6 7h1v1h-1zM9 7h1v1h-1zM12 7h1v1h-1zM3 8h1v1h-1zM6 8h1v1h-1zM9 8h1v1h-1zM12 8h1v1h-1zM3 9h1v1h-1zM7 9h2v1h-2zM12 9h1v1h-1zM3 10h1v1h-1zM12 10h1v1h-1zM3 11h1v1h-1zM12 11h1v1h-1zM4 12h8v1h-8z"/><path fill="#f0963c" d="M1 8h2v1h-2zM1 9h2v1h-2zM1 10h2v1h-2zM4 10h2v1h-2zM1 11h2v1h-2zM4 11h3v1h-3zM2 12h2v1h-2zM2 13h7v1h-7zM4 14h6v1h-6z"/></svg><span>Instagram</span></a>
-<a class="board" href="https://www.youtube.com/@vonkpixel" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="32" height="32" shape-rendering="crispEdges" aria-hidden="true"><path fill="#1c0f08" d="M2 2h12v1h-12zM1 3h1v1h-1zM14 3h1v1h-1zM0 4h1v1h-1zM15 4h1v1h-1zM0 5h1v1h-1zM15 5h1v1h-1zM0 6h1v1h-1zM15 6h1v1h-1zM0 7h1v1h-1zM15 7h1v1h-1zM0 8h1v1h-1zM15 8h1v1h-1zM0 9h1v1h-1zM15 9h1v1h-1zM0 10h1v1h-1zM15 10h1v1h-1zM0 11h1v1h-1zM15 11h1v1h-1zM1 12h1v1h-1zM14 12h1v1h-1zM2 13h12v1h-12z"/><path fill="#d8402c" d="M2 3h12v1h-12zM1 4h14v1h-14zM1 5h5v1h-5zM8 5h7v1h-7zM1 6h5v1h-5zM10 6h5v1h-5zM1 7h5v1h-5zM12 7h3v1h-3zM1 8h5v1h-5zM12 8h3v1h-3z"/><path fill="#fff3c4" d="M6 5h2v1h-2zM6 6h4v1h-4zM6 7h6v1h-6zM6 8h6v1h-6zM6 9h4v1h-4zM6 10h2v1h-2z"/><path fill="#a82c20" d="M1 9h5v1h-5zM10 9h5v1h-5zM1 10h5v1h-5zM8 10h7v1h-7zM1 11h14v1h-14zM2 12h12v1h-12z"/></svg><span>YouTube</span></a>
-</div>
 </section>
 </main>
 <footer>
