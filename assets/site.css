@@ -1,0 +1,104 @@
+/* Shared style for the Vonkpixel home page and the game pages. */
+@font-face{font-family:"Jersey 20";src:url(jersey-20.woff2) format("woff2");font-display:swap}
+:root{color-scheme:dark;--ink:#081012;--wall:#0a1416;--panel:#13201f;--wood:#6b4127;--gold:#d8a24c;--pale:#ffd98a;--text:#f8f3df;--sage:#a9c4b8}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);font:400 22px/1.3 "Jersey 20","Trebuchet MS",system-ui,sans-serif;font-synthesis:none;
+ background:repeating-linear-gradient(#0f1b1b 0 4px,#0c1717 4px 60px,#091213 60px 64px) var(--wall)}
+h1,h2,h3,p,ul{margin:0;padding:0;font-weight:400}
+b{font-weight:400;color:var(--pale)}
+img{display:block;width:100%;height:auto}
+a{color:var(--pale);text-underline-offset:4px}
+a:focus-visible,.shots:focus-visible{outline:3px solid #ffe0a0;outline-offset:4px}
+h1{font-size:46px;line-height:1.05;color:var(--pale);text-shadow:0 3px var(--ink);text-wrap:balance}
+h2{font-size:34px;line-height:1.1;color:var(--pale);text-shadow:0 3px var(--ink);text-wrap:balance}
+.lead{margin-top:10px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+
+/* small wooden signs, hanging from the top edge of the page */
+.boards{display:flex;justify-content:center;gap:24px;padding:16px 8px 10px}
+.board{position:relative;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:4px 11px 4px 9px;color:#2a140a;font-size:20px;line-height:1;text-decoration:none;background:repeating-linear-gradient(#0000 0 12px,#8a532c55 12px 14px),linear-gradient(#d6a066,#b87c46);box-shadow:inset 0 4px #eec48c,inset 0 -4px #8a532c,0 -4px #1c0f08,0 4px #1c0f08,4px 0 #1c0f08,-4px 0 #1c0f08,0 8px #0006}
+.board::before,.board::after{content:"";position:absolute;bottom:calc(100% + 4px);width:4px;height:12px;background:repeating-linear-gradient(#c89a5c 0 4px,#7a5228 4px 8px)}
+.board::before{left:16px}.board::after{right:16px}
+.board:hover{filter:brightness(1.12)}.board:focus-visible{outline:4px solid #ffc83a;outline-offset:6px}
+.board svg{flex:none}
+
+/* wooden frame with brass corners, as in the game */
+.sign{position:relative;border:8px solid var(--wood);box-shadow:inset 0 0 0 4px var(--ink),0 0 0 4px var(--ink);background:var(--panel)}
+.sign::before{content:"";position:absolute;inset:-8px;pointer-events:none;
+ --c:linear-gradient(var(--gold),var(--gold));background:var(--c) 0 0/8px 8px,var(--c) 100% 0/8px 8px,var(--c) 0 100%/8px 8px,var(--c) 100% 100%/8px 8px;background-repeat:no-repeat}
+.btn{display:grid;place-items:center;min-height:60px;padding:8px 22px 12px;font-size:27px;line-height:1;text-align:center;text-decoration:none;color:#2a0d02;background:#f0935a;
+ box-shadow:inset 0 -6px #a84f22,inset 0 4px #ffc79c,0 0 0 4px var(--ink),0 0 34px rgba(255,130,50,.4)}
+.btn:hover{background:#f7a673}
+.btn:active{box-shadow:inset 0 4px #a84f22,0 0 0 4px var(--ink)}
+
+footer{padding:26px 18px 40px;text-align:center;color:var(--sage);background:var(--ink)}
+footer p+p{margin-top:6px}
+footer a{display:inline-block;padding:6px 4px}
+
+/* ---- home page ---- */
+.hero{border-block:4px solid var(--ink);box-shadow:inset 0 0 0 4px var(--wood);background:#0d1716}
+.hero picture{display:block;max-width:1920px;margin:0 auto}
+.intro{max-width:680px;margin:0 auto;padding:30px 18px 0;text-align:center;font-size:25px;text-wrap:balance}
+.games{padding-top:40px;padding-bottom:56px}
+.games>h2{text-align:center}
+.shelf{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:36px 32px;margin-top:22px}
+.game{display:flex;flex-direction:column}
+.game .art{display:block;margin:4px 4px 0}
+.game .art img{aspect-ratio:1024/500;object-fit:cover}
+.game .about{display:flex;flex-direction:column;flex:1;gap:12px;padding:20px 18px 22px}
+.game .btn{margin-top:auto}
+.game h3{font-size:34px;line-height:1.1;color:var(--pale)}
+.status{color:var(--sage)}
+
+/* ---- game page ---- */
+.forge{position:relative;overflow:hidden;box-shadow:0 4px 0 var(--ink)}
+.forge::after{content:"";position:absolute;left:17%;right:17%;top:42%;height:38%;pointer-events:none;
+ background:radial-gradient(60% 70% at 50% 92%,rgba(255,150,50,.55),transparent);animation:glow 2.6s steps(6) infinite alternate}
+@keyframes glow{from{opacity:.25}to{opacity:1}}
+.work{padding:28px 18px 44px;max-width:600px;margin:0 auto}
+/* brass plaque, like the one under the forge */
+.plaque{margin:28px 4px 0;padding:22px 18px 24px;background:linear-gradient(#4a3413,#2b1f0d);border:8px solid var(--gold);box-shadow:inset 0 0 0 4px var(--ink),0 0 0 4px var(--ink),0 0 40px rgba(255,200,90,.22)}
+.plaque p{margin-top:10px}
+.wait{margin:32px 4px 0;padding:22px 18px 24px}
+.wait p{margin-top:12px}
+.wait .btn{margin-top:20px}
+.videos{padding-bottom:48px;text-align:center}
+.films{display:grid;gap:40px;margin-top:24px}
+.films h3{font-size:28px;line-height:1.1;color:var(--pale)}
+.films p{max-width:340px;margin:16px auto 0;color:var(--sage)}
+.film{max-width:300px;margin:16px auto 0;border:8px solid var(--wood);box-shadow:0 0 0 4px var(--ink);background:var(--ink)}
+.film a{position:relative;display:block}
+.film img,.film iframe{display:block;width:100%;height:auto;aspect-ratio:9/16;border:0}
+.film span{position:absolute;left:50%;bottom:7%;transform:translateX(-50%);white-space:nowrap;padding:12px 20px 17px;font-size:27px;line-height:1;color:#2a0d02;background:#f0935a;box-shadow:inset 0 -6px #a84f22,inset 0 4px #ffc79c,0 0 0 4px var(--ink)}
+.film a:hover span{background:#f7a673}
+.note{margin-top:28px;color:var(--sage)}
+.look{padding-bottom:36px}
+.look h2{padding:0 18px}
+.shots{list-style:none;display:flex;gap:16px;margin-top:14px;padding:4px 18px 16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:18px;scrollbar-color:var(--wood) var(--ink)}
+.shots li{flex:0 0 min(62%,250px);scroll-snap-align:start}
+.shots img{box-shadow:0 0 0 4px var(--wood)}
+.shots p{margin-top:12px;color:var(--sage)}
+
+@media (max-width:899px){
+ .forge img{aspect-ratio:1080/1410;object-fit:cover;object-position:top}
+ .forge::after{top:48%;height:44%}
+}
+@media (min-width:700px){
+ .films{grid-template-columns:1fr 1fr;max-width:760px;margin-inline:auto}
+}
+@media (min-width:800px){
+ /* one game fills the shelf; from two games on they stand side by side */
+ .game:only-child{flex-direction:row;align-items:center}
+ .game:only-child .art{flex:0 0 58%;margin:4px 0 4px 4px}
+ .game:only-child .about{padding:24px 28px}
+ .game:only-child .btn{margin-top:8px}
+}
+@media (min-width:900px){
+ .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;max-width:1120px;margin:0 auto;padding:36px 32px 64px;align-items:start}
+ .forge{position:sticky;top:32px;box-shadow:0 0 0 4px var(--ink),0 0 0 12px var(--wood),0 0 0 16px var(--ink)}
+ .work{padding:0;margin:0}
+ h1{font-size:60px}
+ .look{max-width:1120px;margin:0 auto;padding:0 14px 56px}
+ .shots{overflow:visible}.shots li{flex:1}
+}
+@media (prefers-reduced-motion:reduce){.forge::after{animation:none}}
