@@ -51,6 +51,9 @@ footer a{display:inline-block;padding:6px 4px}
 
 /* ---- home page ---- */
 .hero{border-block:4px solid var(--ink)}
+/* low on purpose: the games have to be in view right away */
+.hero img{display:block;width:100%;height:auto;aspect-ratio:1290/560;object-fit:cover;object-position:50% 58%}
+@media (min-width:600px){.hero img{height:224px;aspect-ratio:auto;object-position:center;image-rendering:pixelated}}
 .intro{max-width:680px;margin:0 auto;padding:30px 18px 0;text-align:center;font-size:25px;text-wrap:balance}
 .games{padding-top:40px;padding-bottom:56px}
 .games>h2{text-align:center}
