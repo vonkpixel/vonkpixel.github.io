@@ -23,9 +23,11 @@ const signupRun = async (box, button, path, data, done) => {
   return error;
 };
 
+// Everything about the launch email stays hidden until the service runs.
+if (SIGNUP_URL) document.querySelectorAll('[data-signup]').forEach(e => { e.hidden = false; });
+
 const newsBox = document.querySelector('#news');
 if (newsBox && SIGNUP_URL) {
-  newsBox.hidden = false;
   if (location.hash === '#news') newsBox.scrollIntoView();
   const form = newsBox.querySelector('form');
   form.addEventListener('submit', async e => {
