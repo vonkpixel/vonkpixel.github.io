@@ -42,7 +42,7 @@ if (confirmBox) {
   const button = confirmBox.querySelector('button'), token = location.hash.slice(1);
   if (!token || !SIGNUP_URL) { button.hidden = true; const s = confirmBox.querySelector('.status'); s.textContent = signupTrouble.link; s.classList.add('bad'); }
   button.addEventListener('click', async () => {
-    const error = await signupRun(confirmBox, button, '/confirm', { token }, 'You are on the list. Thank you! We will email you when there is news.');
+    const error = await signupRun(confirmBox, button, '/confirm', { token }, 'You are on the list. Thank you! You will get one email from us when Fold & Forge comes out.');
     if (!error || error === 'link') button.hidden = true;
     if (!error) {
       confirmBox.querySelector('h1').textContent = 'Welcome to the forge';
