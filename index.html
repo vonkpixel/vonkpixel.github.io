@@ -13,7 +13,7 @@
 <link rel="icon" type="image/png" href="assets/icon.png">
 <link rel="apple-touch-icon" href="assets/icon.png">
 <link rel="preload" href="assets/jersey-20.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?2">
+<link rel="stylesheet" href="assets/site.css?3">
 </head><body>
 <header>
 <div class="boards">
@@ -27,6 +27,18 @@
 </header>
 <main>
 <p class="intro">Vonkpixel is a small studio that makes pixel art games. Vonk is Dutch for spark.</p>
+<section class="sign signup alone" id="news" hidden>
+<h2>Be there at launch</h2>
+<p>Leave your email address and we will let you know when Fold &amp; Forge comes out.</p>
+<form novalidate>
+<label for="email">Your email address</label>
+<input id="email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required aria-describedby="news-status">
+<p class="trap" aria-hidden="true"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></p>
+<button class="btn" type="submit">Keep me posted</button>
+</form>
+<p class="status" id="news-status" role="status"></p>
+<p class="small">Only news about Vonkpixel games. You can unsubscribe in every email. <a href="privacy/">How we use your address</a>.</p>
+</section>
 <section class="wrap games">
 <h2>Our games</h2>
 <ul class="shelf">
@@ -45,5 +57,7 @@
 </main>
 <footer>
 <p>Questions or feedback: <a href="mailto:vonkpixel@gmail.com">vonkpixel@gmail.com</a></p>
+<p><a href="privacy/">Mailing list privacy</a></p>
 </footer>
+<script src="assets/signup.js"></script>
 </body></html>
