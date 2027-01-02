@@ -187,3 +187,9 @@ button.btn:focus-visible,.signup input:focus-visible{outline:4px solid #ffe0a0;o
 .follow .boards{justify-content:center}
 .text b{user-select:all}
 .text .mail{margin-top:18px;text-align:center}
+
+/* ---- Steam wishlist, hidden until steam.js has the address ---- */
+.steam{margin:32px 4px 0;padding:22px 18px 26px}
+.steam p{margin-top:10px}
+.steam .board{margin:30px 4px 0}
+.game .about .board{align-self:flex-start;margin:20px 4px 4px}
